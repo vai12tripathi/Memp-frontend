@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEMP - Men Collection</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="logo.png">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            MEMP
+        </div>
+
+        <ul class="menu">
+            <li>
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="men.html" class="active">
+                    <i class="fa-solid fa-person"></i>
+                    <span>Men</span>
+                </a>
+            </li>
+            <li>
+                <a href="tshirts.html">
+                    <i class="fa-solid fa-shirt"></i>
+                    <span>T-Shirts</span>
+                </a>
+            </li>
+            <li>
+                <a href="shirts.html">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Shirts</span>
+                </a>
+            </li>
+            <li>
+                <a href="pants.html">
+                    <i class="fa-solid fa-socks"></i>
+                    <span>Pants</span>
+                </a>
+            </li>
+            <li>
+                <a href="shoes.html">
+                    <i class="fa-solid fa-shoe-prints"></i>
+                    <span>Shoes</span>
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="search-box">
+                <input type="text" placeholder="Search men's collection...">
+                <button type="button" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <nav class="header-menu">
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </a>
+
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Cart</span>
+                    <span class="header-count cart-count" style="display: none;">0</span>
+                </a>
+
+                <a href="wishlist.html">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Wishlist</span>
+                    <span class="header-count wishlist-count wishlist-badge" style="display: none;">0</span>
+                </a>
+
+                <a href="#" title="Notifications">
+                    <i class="fa-solid fa-bell"></i>
+                </a>
+            </nav>
+        </header>
+
+        <!-- Men Collection -->
+        <section class="men-page">
+            <h2 class="section-title">Men Collection</h2>
+            <p class="section-desc">Explore the curated premium fashion collection designed by MEMP.</p>
+
+            <div class="products">
+
+                <!-- Product 1 -->
+                <div class="card">
+                    <img src="image5.png" class="product-image" alt="Oversized T-Shirt">
+                    <h3>Oversized T-Shirt</h3>
+                    <p>₹799</p>
+                    <div class="card-actions">
+                        <button class="product-cart-btn">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                        <button class="product-wishlist-btn" title="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="card">
+                    <img src="image9.png" class="product-image" alt="White Casual Shirt">
+                    <h3>White Casual Shirt</h3>
+                    <p>₹999</p>
+                    <div class="card-actions">
+                        <button class="product-cart-btn">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                        <button class="product-wishlist-btn" title="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="card">
+                    <img src="image13 (1).png" class="product-image" alt="Blue Jeans">
+                    <h3>Blue Jeans</h3>
+                    <p>₹1,499</p>
+                    <div class="card-actions">
+                        <button class="product-cart-btn">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                        <button class="product-wishlist-btn" title="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="card">
+                    <img src="image17.png" class="product-image" alt="Running Shoes">
+                    <h3>Running Shoes</h3>
+                    <p>₹2,499</p>
+                    <div class="card-actions">
+                        <button class="product-cart-btn">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                        <button class="product-wishlist-btn" title="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 <strong>MEMP Clothing</strong> | Handcrafted Frontend Experience</p>
+        </footer>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
